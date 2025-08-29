@@ -1,0 +1,41 @@
+package edu;
+
+import java.util.Arrays;
+
+public class Principal {
+
+public static void main(String[] args) {
+	
+	Paciente a = new Paciente("Juninho dos Gás", 799987898, 34);
+	Paciente b = new Paciente("Zé do Morango", 799923898, 54);
+	Paciente d = new Paciente("Fiote de CruzCredo", 729997898, 24);
+	Paciente e = new Paciente("Jamelão da Espaduada", 723987598, 90);
+	Paciente f = new Paciente("Leon", 799987898, 84);
+	Paciente g = new Paciente("Lindolfo", 793534598, 24);
+	Paciente h = new Paciente("Bonitofa", 794646598, 74);
+	
+	ColecaoPaciente c = new ColecaoPaciente();
+	
+	//Professor, aqui estão os pacientes cadastrados.
+	c.cadastrarPaciente(a);
+	c.cadastrarPaciente(b);
+	c.cadastrarPaciente(d);
+	c.cadastrarPaciente(e);
+	c.cadastrarPaciente(f);
+	c.cadastrarPaciente(g);
+	
+	
+	//Professor, aqui o senhor vê a quantidade de pacientes.
+	System.out.println("A quantidade de pacientes é: " + c.quantidade());
+	
+	//Professor, aqui o senhor vê a quantidade total de pacientes listados. 
+	c.listarPacientes();
+	
+	
+	
+	
+	
+}
+	
+	
+}

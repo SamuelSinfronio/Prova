@@ -1,0 +1,39 @@
+package edu;
+
+import java.util.Arrays;
+
+public class ColecaoPaciente {
+
+Paciente[] pacientes = new Paciente[5];
+int totalPaciente = 0;
+
+private void aumentarVetor() {
+	
+	if(this.totalPaciente==this.pacientes.length) {
+	
+	//Professor, isso dobra o tamanho do array.
+	Paciente[] novoPaciente = new Paciente[this.pacientes.length*2];
+	System.arraycopy(this.pacientes, 0, novoPaciente, 0, this.pacientes.length);
+	this.pacientes = novoPaciente;
+	
+	}
+	
+	
+}
+	
+public void cadastrarPaciente(Paciente c) {
+	
+	aumentarVetor();
+	this.pacientes[this.totalPaciente] = c;
+	this.totalPaciente++;
+	
+	
+	
+}
+
+
+
+
+
+
+}

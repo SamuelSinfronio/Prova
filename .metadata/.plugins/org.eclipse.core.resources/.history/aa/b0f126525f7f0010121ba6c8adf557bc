@@ -1,0 +1,14 @@
+package listaEncadeada3;
+
+import java.util.Scanner;
+
+public class Principal {
+
+	Scanner in = new Scanner(System.in);
+	int cont = 0;
+	List l = new Lista();
+	
+
+
+
+}

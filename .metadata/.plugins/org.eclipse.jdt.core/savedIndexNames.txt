@@ -1,0 +1,5 @@
+INDEX VERSION 1.134+C:\Users\202210070006\Documents\STS\Prova\.metadata\.plugins\org.eclipse.jdt.core
+3393636404.index
+871419216.index
+1865797976.index
+308815131.index

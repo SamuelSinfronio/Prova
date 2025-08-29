@@ -1,0 +1,27 @@
+package edu;
+
+import java.util.Arrays;
+
+public class Principal {
+
+public static void main(String[] args) {
+	
+	Paciente a = new Paciente("Juninho dos Gás", 799987898, 34);
+	Paciente b = new Paciente("Zé do Morango", 799923898, 54);
+	Paciente d = new Paciente("Fiote de CruzCredo", 729997898, 24);
+	Paciente e = new Paciente("Jamelão da Espaduada", 723987598, 90);
+	Paciente f = new Paciente("Leon", 799987898, 84);
+	
+	ColecaoPaciente c = new ColecaoPaciente();
+	
+	c.cadastrarPaciente(d);
+	
+	
+	
+	System.out.println(d);
+	
+	
+}
+	
+	
+}
